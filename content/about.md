@@ -6,5 +6,5 @@ title = 'About'
 
 Hi! I'm Marshaun and welcome to my corner of the internet on whitemars.dev!
 
-Feel free to read my content and learn with me..
+Feel free to read the content and learn with me.
 We'll learn as we go.
