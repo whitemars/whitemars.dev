@@ -1,7 +1,7 @@
 +++
-date = '2026-11-23T21:21:27-05:00'
-draft = true
-title = 'Let's Learn in Public'
+date = '2026-12-01T21:21:27-05:00'
+draft = false
+title = "Let's Learn in Public"
 +++
 
 ## How I got here?

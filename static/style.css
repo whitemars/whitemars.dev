@@ -1,0 +1,18 @@
+:root {
+  --font-size: 0.85rem;
+  --line-height: 1.5em;
+}
+
+.container {
+  max-width: 75ch;
+  margin: 0 auto;
+}
+
+.post-title {
+  font-size: 1rem;
+}
+
+.post-content {
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
