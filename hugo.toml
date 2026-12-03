@@ -1,4 +1,4 @@
-baseURL = '/'
+baseURL = 'https://whitemars.dev/'
 locale = 'en-us'
 title = 'whitemars'
 theme = "terminal"
