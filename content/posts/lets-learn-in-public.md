@@ -2,6 +2,12 @@
 date = '2026-12-01T21:21:27-05:00'
 draft = false
 title = "Let's Learn in Public"
+description = "Reflections on why I'm starting to write and share my journey in public."
+tags = ["learning", "writing", "reflection"]
+keywords = ["learn in public", "blogging", "tech journey"]
+showFullContent = false
+readingTime = true
+hideComments = false
 +++
 
 ## How I got here?
