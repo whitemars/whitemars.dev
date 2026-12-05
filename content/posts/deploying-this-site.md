@@ -1,15 +1,11 @@
 +++
 title = "Deploying This Site"
 date = "2026-12-04T17:56:15-05:00"
-#dateFormat = "2006-01-02" # This value can be configured for per-post date formatting
-author = ""
-authorTwitter = "" #do not include @
-cover = ""
-tags = ["", ""]
-keywords = ["", ""]
-description = ""
+description = "Reflections and lessons learned while deploying this site using Hugo and Cloudflare Workers."
+tags = ["hugo", "cloudflare", "deployment"]
+keywords = ["hugo", "cloudflare workers", "static site"]
 showFullContent = false
-readingTime = false
+readingTime = true
 hideComments = false
 +++
 
@@ -75,7 +71,7 @@ Went to [Hugo](https://gohugo.io) and browsed the themes that I could use.
 Decided to go with the [terminal](https://github.com/panr/hugo-theme-terminal) because I like retro themes and to be honest it just seemed like a fun theme.
 We'll see how long I keep this.
 
-Now on to more more important things to me.
+Now on to more important things to me.
 Where was I going to host this?
 
 ## Deploying to Cloudflare
@@ -118,5 +114,5 @@ I'll have to explore that Cloudflare Worker GitHub integration more and maybe I'
 ## Conclusion
 
 Deploying this site took a couple hours.
-I wish I had did this earlier.
+I wish I had done this earlier.
 But I'm happy I have this now and I can build from here. 
